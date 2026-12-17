@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "product": {
+    "name": "HD Admin TvX",
+    "description": "Histórico público de atualizações"
+  },
+  "versions": [
+    {
+      "version": "1.1",
+      "date": "2026-12-17",
+      "messages": {
+        "pt": "O começo...",
+        "en": "The beginning...",
+        "es": "El comienzo...",
+        "ru": "Начало...",
+        "de": "Der Anfang..."
+      }
+    }
+  ]
+}
