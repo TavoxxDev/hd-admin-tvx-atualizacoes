@@ -8,3 +8,6 @@ a:focus-visible{outline-color:#ff747b}.toplink{background:#2a171a;border-color:#
 .hero-button{border-color:#ff8990;background:#d92636;box-shadow:0 4px 0 #8f1420,0 10px 24px #26040d80}.hero-button:hover{background:#ef3d4c}.hero-button.secondary{background:#3a1c22;border-color:#a96169;box-shadow:0 4px 0 #1b0d11,0 10px 24px #26040d80}.hero-button.secondary:hover{background:#5a2831}
 .list{border-left-color:#793942}.card{background:linear-gradient(125deg,#27191c,#1c1215);border-color:#4a2e33}.card:before{background:#ff4a52}.version{color:#ff797f}.spin{border-top-color:#ff747b}footer{border-color:#432b30}
 @media(max-width:650px){.top{height:70px}.mark{width:50px;height:50px}.brand{gap:6px;font-size:15px}}
+
+/* Encaixe da arte completa e cenário em vermelho. */
+.mark{display:flex;align-items:center;justify-content:center}.mark img{width:128%;height:128%;flex:none}.scene{filter:grayscale(1) brightness(.75)}.hero:after{content:"";position:absolute;inset:0;background:#ec142f;mix-blend-mode:color;pointer-events:none;z-index:1}
